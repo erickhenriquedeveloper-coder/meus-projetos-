@@ -61,7 +61,11 @@ a.it:hover{transform:translateX(6px);box-shadow:0 14px 30px #232f3e26}
 .it .go{font-size:.72rem;font-weight:800;padding:6px 12px;border-radius:99px;background:var(--orange);white-space:nowrap}
 .it.soon{cursor:default}@keyframes ins{to{opacity:.65;transform:none}}.it.soon{animation-name:ins}.it.soon .go{background:var(--light);color:var(--gray)}
 .it.arm{border-left-color:#7AA116}.it.bd{border-left-color:#3B48CC}.it.an{border-left-color:#8C4FFF}.it.arm .e{background:#7aa1161a}.it.bd .e{background:#3b48cc1a}.it.an .e{background:#8c4fff1a}
-@media(max-width:820px){.viz{display:none}}
+@media(max-width:820px){.viz{display:none}.menu{gap:20px}.cards{flex-direction:column;flex-wrap:nowrap;gap:12px;width:min(440px,92vw)}
+button.card{width:100%;height:auto;display:grid;grid-template-columns:72px 1fr;column-gap:14px;align-items:center;padding:12px 14px 12px 12px;border-top:0;border-left:5px solid var(--cc);border-radius:16px}
+.card .pic{position:static;width:72px;height:72px;border-radius:14px;grid-row:1/4}.card .pic img{width:48px;height:48px;border-radius:11px;box-shadow:0 8px 18px #232f3e26}
+.card h3,.card p,.card .ph{position:static}.card h3{font-size:1.1rem}.card p{font-size:.74rem;line-height:1.4;margin-top:3px}
+.card .ph{background:none;color:var(--cc);padding:0;margin-top:6px;justify-content:flex-start;gap:6px;font-size:.72rem}}
 </style></head><body>
 <button class="back" id="back" aria-label="Voltar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <section class="menu"><h2 id="mt"><small>ESCOLHA UMA CATEGORIA</small>Serviços de dados na AWS</h2>
